@@ -1,0 +1,5 @@
+html { scroll-padding-top: 56px; }
+#home { margin-top: 56px; }
+.hero-photo { width: 320px; height: 400px; object-fit: cover; object-position: top; }
+.about-photo { width: 200px; height: 200px; object-fit: cover; object-position: 50% 30%; }
+.card-body a { color: #0a58ca; }
